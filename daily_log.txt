@@ -1,0 +1,18 @@
+@powershell
+#check wsl version is 2.
+wsl -l -v 
+
+#create a new directory
+New-Item -ItemType Directory -Path C:\LFS -Force
+
+@diskpart
+create vdisk file="C:\LFS\LFS.vhdx" maximum=61440 type=expandable
+
+exit
+
+@Debian
+#check compatibility
+bash version-check.sh
+
+#resolve compatibility issues if any. Use AI for that.
+
