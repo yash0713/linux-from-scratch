@@ -16,3 +16,10 @@ bash version-check.sh
 
 #resolve compatibility issues if any. Use AI for that.
 
+@powershell-admin
+#mounted my virtual disk. This disk will be used to write the LFS to.
+wsl --mount --vhd "C:\LFS\LFS.vhdx" --bare
+
+@Debian
+#list the mount points. this will show the vdisk we have mounted.
+lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS
